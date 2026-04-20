@@ -12,7 +12,6 @@ public class Main {
     public static void main(String[] args) {
 
         CentroControl gestor = new CentroControl();
-
         Vehiculo dron = new DronTransporte("Dron-001");
         Vehiculo camion = new CamionAutonomo("Camion-002");
 
